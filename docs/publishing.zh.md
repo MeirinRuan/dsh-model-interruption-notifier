@@ -16,7 +16,7 @@ pnpm pack --out <external-output-directory>/dsh-model-interruption-notifier.tgz
 
 创建公开仓库，推送已审查的提交，并添加 `dsh-plugin` topic。创建版本标签及对应 GitHub Release，附加预构建归档，资产名固定为 `dsh-model-interruption-notifier.tgz`。后续版本保持该资产名，使 `releases/latest/download/` 持续有效。GitHub 自动生成的源码 ZIP 不能代替预构建 npm tarball。
 
-当前兼容声明是 `engines.dsh` 中的精确 DSH 版本。验证相关 Host 与 Client 服务后才能扩大范围。使用 Release 归档不需要发布 npm；npm 发布是可选项，发布包的 `repository` 字段必须与公开 GitHub 仓库一致。
+支持的 DSH 版本由 `engines.dsh` 声明。验证相关 Host 与 Client 服务后才能扩大范围。使用 Release 归档不需要发布 npm；npm 发布是可选项，发布包的 `repository` 字段必须与公开 GitHub 仓库一致。
 
 ## 申请 dsh-market 收录
 

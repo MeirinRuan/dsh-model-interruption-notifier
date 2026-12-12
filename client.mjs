@@ -4,7 +4,7 @@ import {resumeFailure} from './resume.mjs';
 import {dictionaries} from './locales.mjs';
 
 export const name = 'model-interruption-notifier-client';
-export const inject = ['slots', 'locale', 'sessions', 'configForms'];
+export const inject = ['slots', 'locale', 'sessions', 'configForms', 'uiSession.sessionStatus'];
 const NS = 'modelInterruptionNotifier';
 const h = React.createElement;
 const css = `

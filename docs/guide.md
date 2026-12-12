@@ -4,7 +4,7 @@ English | [中文](guide.zh.md)
 
 ## Install
 
-The package declares support for DSH `0.2.2-rc.1` only. Other DSH versions need separate verification because the extension APIs are pre-stable. Development requires Node.js `^22.19.0 || >=24.0.0` and pnpm `11.28.5`.
+The package declares support for DSH `0.2.3-alpha.4 || >=0.3.0-0 <0.4.0-0`. Its client requires the independent session-status plugin. Development requires Node.js `^22.19.0 || >=24.0.0` and pnpm `11.28.5`.
 
 Use a prebuilt `.tgz` from the project's GitHub Releases when a release is available. Install the downloaded file through DSH Plugin Manager, or replace the path below and run the DSH CLI. These examples target the `web` profile. To target `desktop` from the Desktop CLI, first open Desktop once to initialize it, then fully quit Desktop before running plugin commands:
 
